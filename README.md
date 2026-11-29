@@ -1,16 +1,27 @@
 # Assistant Montage
 
-**Préparez vos projets de montage en quelques clics** : import des cartes mémoire, rangement des rushs, proxies, synchronisation du son et projet Adobe Premiere Pro prêt à monter (chutiers, séquences de dérushage, séquence de synchronisation).
+**Préparez vos projets de montage en quelques clics** : import des cartes mémoire, rangement des rushs, proxies, synchronisation du son et projet Adobe Premiere Pro prêt à monter (chutiers, séquences de dérushage).
 
-> Version bêta, gratuite. Pour Windows 10 (version 2004 ou plus récente) et Windows 11, 64 bits.
+> Version bêta, gratuite.
 
 ## ⬇️ Télécharger
 
-**[Télécharger Assistant Montage pour Windows](https://github.com/adammkfr/assistant-montage-releases/releases/latest/download/AssistantMontage-win-Setup.exe)**, la dernière version, environ 160 Mo.
+| Système | Téléchargement (toujours la dernière version) | Taille |
+|---|---|---|
+| 🪟 **Windows** 10 (2004 ou plus récent) et 11, 64 bits | **[Assistant Montage pour Windows](https://github.com/adammkfr/assistant-montage-releases/releases/latest/download/AssistantMontage-win-Setup.exe)** | ~160 Mo |
+| 🍎 **Mac Apple Silicon** (puce M1, M2, M3, M4…) — *expérimental* | **[Assistant Montage pour Mac Apple Silicon](https://github.com/adammkfr/assistant-montage-releases/releases/latest/download/AssistantMontage-osx-arm64-Setup.pkg)** | ~70 Mo |
+| 🍎 **Mac Intel** — *expérimental* | **[Assistant Montage pour Mac Intel](https://github.com/adammkfr/assistant-montage-releases/releases/latest/download/AssistantMontage-osx-x64-Setup.pkg)** | ~75 Mo |
 
-Ce lien donne toujours la version la plus récente. Notes de chaque version : [Versions](https://github.com/adammkfr/assistant-montage-releases/releases).
+Quel Mac avez-vous ? Menu  › **À propos de ce Mac** : « Puce Apple M… » = Apple Silicon ; « Processeur Intel… » = Intel. macOS 12 Monterey ou plus récent.
 
-## Installation
+Notes de chaque version : [Versions](https://github.com/adammkfr/assistant-montage-releases/releases).
+
+> [!WARNING]
+> **Versions Mac expérimentales.** Le moteur (import, copie vérifiée, proxies, synchronisation, rangement) a été testé sur macOS, mais
+> **l'intégration avec Premiere Pro sur Mac reste à valider** (installation du panneau, création du projet, chutiers et séquences).
+> Merci de signaler tout problème (voir plus bas). La version Windows est la version de référence.
+
+## Installation sur Windows
 
 1. Ouvrez le fichier téléchargé `AssistantMontage-win-Setup.exe`.
 2. **Avertissement Windows** : la bêta n'a pas encore de signature de code payante. Windows SmartScreen peut donc afficher « Windows a protégé votre ordinateur ».
@@ -25,11 +36,24 @@ Ce lien donne toujours la version la plus récente. Notes de chaque version : [V
 
    Ensuite, dans Premiere : **Fenêtre › Extensions UXP › Assistant Montage**.
 
-Guide complet du bêta-testeur : [GUIDE-BETA.md](GUIDE-BETA.md).
+Guide complet du bêta-testeur Windows : [GUIDE-BETA.md](GUIDE-BETA.md).
+
+## Installation sur Mac (expérimental)
+
+1. Ouvrez le fichier `.pkg` téléchargé. macOS affiche « … n'a pas été ouvert » : cliquez sur **Terminé** (pas sur « Placer dans la corbeille »).
+2. **Gatekeeper** : la bêta n'est pas signée par un compte développeur Apple. Ouvrez **Réglages Système › Confidentialité et sécurité** et, tout en bas, cliquez sur **Ouvrir quand même**, puis confirmez avec votre mot de passe ou Touch ID.
+   - C'est le fonctionnement normal de macOS pour une application non notarisée : **ne désactivez jamais Gatekeeper**, ce n'est pas nécessaire.
+   - Si le même message apparaît au premier lancement de l'application, refaites cette étape pour « Assistant Montage ».
+3. Suivez l'installateur : Assistant Montage est placé dans **Applications**. Node.js, FFmpeg et FFprobe sont inclus : rien d'autre à installer.
+4. macOS vous demandera d'**autoriser** l'accès aux volumes amovibles (cartes SD, disques externes) et, si vous les ouvrez dans l'application, aux dossiers Téléchargements, Bureau ou Documents. Pendant la bêta, il peut reposer ces questions après une mise à jour.
+5. Premiere Pro : panneau à installer depuis l'application (**Paramètres › Premiere Pro**, Creative Cloud ouvert). **Fermez Premiere Pro** avant de déplacer un projet, de l'envoyer à la Corbeille ou d'annuler un import : sur Mac, l'application refuse ces opérations tant que Premiere est ouvert, par sécurité.
+
+Guide complet Mac : [GUIDE-MAC.md](GUIDE-MAC.md).
 
 ## Mises à jour
 
-Quand une nouvelle version est publiée ici, l'application la propose en bas à droite : **Installer et redémarrer**.
+Quand une nouvelle version est publiée ici, l'application la propose : **Installer et redémarrer**.
+- Chaque système reçoit **sa propre** mise à jour (Windows, Mac Apple Silicon, Mac Intel), chacune avec son flux.
 - Chaque mise à jour est **signée** : l'application refuse toute version dont la signature Ed25519 ne correspond pas à celle de l'éditeur.
 - Le fichier téléchargé est contrôlé avec son empreinte SHA-256.
 - Vos projets, modèles et réglages sont conservés.
@@ -41,16 +65,18 @@ Quand une nouvelle version est publiée ici, l'application la propose en bas à 
 
 ## Désinstaller
 
-Ouvrez **Paramètres Windows › Applications › Assistant Montage › Désinstaller**. Vos projets et vos données (`%LOCALAPPDATA%\Assistant Montage`) ne sont pas supprimés.
+- **Windows** : **Paramètres › Applications › Assistant Montage › Désinstaller**. Vos projets et vos données (`%LOCALAPPDATA%\Assistant Montage`) ne sont pas supprimés.
+- **Mac** : quittez Assistant Montage, puis glissez **Applications › Assistant Montage** dans la Corbeille. Vos projets et vos données (`~/Library/Application Support/Assistant Montage`) ne sont pas supprimés.
 
 ## Licences
 
 - Assistant Montage est un logiciel gratuit en version bêta, dont le code n'est pas public.
-- Il inclut **Node.js** (licence MIT) et **FFmpeg** (licence LGPL v3, sans modification). Les textes de licence et l'origine exacte de chaque composant sont installés avec le programme (`LICENCES-TIERS.txt`, dossier `runtime`).
-- Adobe, Premiere Pro et Creative Cloud sont des marques d'Adobe. Assistant Montage n'est pas affilié à Adobe.
+- Il inclut **Node.js** (licence MIT) et **FFmpeg** (licence LGPL v3 ; sur Mac, compilé depuis le code source sans composant GPL). Les textes de licence et l'origine exacte de chaque composant sont installés avec le programme (`LICENCES-TIERS.txt`, dossier `runtime`).
+- Adobe, Premiere Pro et Creative Cloud sont des marques d'Adobe. Apple, Mac et macOS sont des marques d'Apple. Assistant Montage n'est affilié ni à Adobe ni à Apple.
 
 ## Signaler un problème
 
-Ouvrez un ticket dans [Issues](https://github.com/adammkfr/assistant-montage-releases/issues). Indiquez la version, ce que vous avez fait et ce qui s'est passé.
-- Joignez si possible `classeur.log` et `service.log`, à prendre dans `%LOCALAPPDATA%\Assistant Montage`.
-- **Relisez-les avant** : ils contiennent les noms de vos dossiers de projet.
+Ouvrez un ticket dans [Issues](https://github.com/adammkfr/assistant-montage-releases/issues). Indiquez le système (Windows, Mac Apple Silicon ou Intel), la version, ce que vous avez fait et ce qui s'est passé.
+- Joignez si possible les journaux, **après les avoir relus** (ils contiennent les noms de vos dossiers de projet) :
+  - Windows : `classeur.log` et `service.log`, dans `%LOCALAPPDATA%\Assistant Montage` ;
+  - Mac : `ouverture.log` et `service.log`, dans `~/Library/Application Support/Assistant Montage`.
