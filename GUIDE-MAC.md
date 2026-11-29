@@ -1,5 +1,9 @@
 # Installer Assistant Montage sur Mac (bêta)
 
+> [!WARNING]
+> **Version Mac expérimentale.** Le moteur (import, copie vérifiée, proxies, synchronisation, rangement) a été testé sur macOS ;
+> **l'intégration avec Premiere Pro sur Mac reste à valider**. Merci de signaler tout problème dans les Issues.
+
 ## 1. Télécharger la bonne version
 
 | Votre Mac | Lien (toujours la dernière version) |
