@@ -10,7 +10,7 @@ Tout reste sur votre ordinateur. Assistant Montage n'envoie aucune donnée, sauf
 - **Travaillez sur des copies de test**, pas sur un projet client en cours. C'est une bêta.
 
 ## 2. Installer
-1. Téléchargez `AssistantMontage-win-Setup.exe` depuis https://github.com/adammkfr/assistant-montage-releases (lien « Télécharger »).
+1. Téléchargez `AssistantMontage-win-Setup.exe` avec le lien de téléchargement reçu après l'achat.
 2. Double-cliquez dessus. Windows peut afficher **« Windows a protégé votre ordinateur »**, parce que la bêta n'est pas encore signée.
    - Cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
    - Si Windows bloque l'installation sans proposer ce choix, c'est que le **Contrôle intelligent des applications** est actif. Ne le désactivez pas : prévenez-nous, nous chercherons une solution avec vous.

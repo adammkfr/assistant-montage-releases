@@ -6,10 +6,12 @@
 
 ## 1. Télécharger la bonne version
 
-| Votre Mac | Lien (toujours la dernière version) |
+Le lien de téléchargement est envoyé après l'achat. Choisissez le fichier qui correspond à votre Mac :
+
+| Votre Mac | Installateur |
 |---|---|
-| **Apple Silicon** (M1, M2, M3, M4…) | https://github.com/adammkfr/assistant-montage-releases/releases/latest/download/AssistantMontage-osx-arm64-Setup.pkg |
-| **Intel** | https://github.com/adammkfr/assistant-montage-releases/releases/latest/download/AssistantMontage-osx-x64-Setup.pkg |
+| **Apple Silicon** (M1, M2, M3, M4…) | `AssistantMontage-osx-arm64-Setup.pkg` |
+| **Intel** | `AssistantMontage-osx-x64-Setup.pkg` |
 
 Pour savoir lequel vous avez : menu  › **À propos de ce Mac**. La ligne « Puce » (Apple M…) indique Apple Silicon ;
 « Processeur » (Intel…) indique Intel. macOS 12 Monterey ou plus récent est nécessaire.

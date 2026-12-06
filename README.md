@@ -4,17 +4,20 @@
 
 > Version bêta, gratuite.
 
-## ⬇️ Télécharger
+## ⬇️ Obtenir Assistant Montage
 
-| Système | Téléchargement (toujours la dernière version) | Taille |
+L'installateur n'est pas distribué sur cette page : **le lien de téléchargement est envoyé après l'achat**. Les mises à jour
+sont ensuite gratuites et arrivent dans l'application, sans compte ni clé.
+
+| Système | Installateur | Taille |
 |---|---|---|
-| 🪟 **Windows** 10 (2004 ou plus récent) et 11, 64 bits | **[Assistant Montage pour Windows](https://github.com/adammkfr/assistant-montage-releases/releases/latest/download/AssistantMontage-win-Setup.exe)** | ~160 Mo |
-| 🍎 **Mac Apple Silicon** (puce M1, M2, M3, M4…) — *expérimental* | **[Assistant Montage pour Mac Apple Silicon](https://github.com/adammkfr/assistant-montage-releases/releases/latest/download/AssistantMontage-osx-arm64-Setup.pkg)** | ~70 Mo |
-| 🍎 **Mac Intel** — *expérimental* | **[Assistant Montage pour Mac Intel](https://github.com/adammkfr/assistant-montage-releases/releases/latest/download/AssistantMontage-osx-x64-Setup.pkg)** | ~75 Mo |
+| 🪟 **Windows** 10 (2004 ou plus récent) et 11, 64 bits | `AssistantMontage-win-Setup.exe` | ~160 Mo |
+| 🍎 **Mac Apple Silicon** (puce M1, M2, M3, M4…) — *expérimental* | `AssistantMontage-osx-arm64-Setup.pkg` | ~70 Mo |
+| 🍎 **Mac Intel** — *expérimental* | `AssistantMontage-osx-x64-Setup.pkg` | ~75 Mo |
 
 Quel Mac avez-vous ? Menu  › **À propos de ce Mac** : « Puce Apple M… » = Apple Silicon ; « Processeur Intel… » = Intel. macOS 12 Monterey ou plus récent.
 
-Notes de chaque version : [Versions](https://github.com/adammkfr/assistant-montage-releases/releases).
+Notes de chaque version : [Versions](https://github.com/adammkfr/assistant-montage-releases/releases). Les fichiers joints aux versions servent aux mises à jour automatiques de l'application ; ce ne sont pas des installateurs.
 
 > [!WARNING]
 > **Versions Mac expérimentales.** Le moteur (import, copie vérifiée, proxies, synchronisation, rangement) a été testé sur macOS, mais
