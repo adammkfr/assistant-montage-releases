@@ -2,7 +2,7 @@
 
 **Préparez vos projets de montage en quelques clics** : import des cartes mémoire, rangement des rushs, proxies, synchronisation du son et projet Adobe Premiere Pro prêt à monter (chutiers, séquences de dérushage).
 
-> Version bêta, gratuite.
+> Version bêta.
 
 ## ⬇️ Obtenir Assistant Montage
 
@@ -73,7 +73,7 @@ Quand une nouvelle version est publiée ici, l'application la propose : **Instal
 
 ## Licences
 
-- Assistant Montage est un logiciel gratuit en version bêta, dont le code n'est pas public.
+- Assistant Montage est un logiciel propriétaire, en version bêta, dont le code n'est pas public.
 - Il inclut **Node.js** (licence MIT) et **FFmpeg** (licence LGPL v3 ; sur Mac, compilé depuis le code source sans composant GPL). Les textes de licence et l'origine exacte de chaque composant sont installés avec le programme (`LICENCES-TIERS.txt`, dossier `runtime`).
 - Adobe, Premiere Pro et Creative Cloud sont des marques d'Adobe. Apple, Mac et macOS sont des marques d'Apple. Assistant Montage n'est affilié ni à Adobe ni à Apple.
 
